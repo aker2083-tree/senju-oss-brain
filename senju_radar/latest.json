@@ -1,0 +1,48 @@
+{
+  "time": "2026-12-25T18:44:21.990250+00:00",
+  "status": "ok",
+  "errors": [],
+  "candidates": [
+    {
+      "name": "trycua/cua",
+      "url": "https://github.com/trycua/cua",
+      "pushed": "2026-12-25T18:33:31Z",
+      "license": "MIT",
+      "stars": 37087,
+      "topic": "agent sandbox"
+    },
+    {
+      "name": "vercel/eve",
+      "url": "https://github.com/vercel/eve",
+      "pushed": "2026-12-25T18:23:32Z",
+      "license": "Apache-2.0",
+      "stars": 6322,
+      "topic": "agent sandbox"
+    },
+    {
+      "name": "IBM/mcp-context-forge",
+      "url": "https://github.com/IBM/mcp-context-forge",
+      "pushed": "2026-12-24T10:21:57Z",
+      "license": "Apache-2.0",
+      "stars": 5075,
+      "topic": "agent tool discovery"
+    },
+    {
+      "name": "strukto-ai/mirage",
+      "url": "https://github.com/strukto-ai/mirage",
+      "pushed": "2026-12-25T18:44:29Z",
+      "license": "Apache-2.0",
+      "stars": 4077,
+      "topic": "agent sandbox"
+    },
+    {
+      "name": "boxlite-ai/boxlite",
+      "url": "https://github.com/boxlite-ai/boxlite",
+      "pushed": "2026-12-25T18:26:02Z",
+      "license": "Apache-2.0",
+      "stars": 2793,
+      "topic": "agent sandbox"
+    }
+  ],
+  "note": "Metadata only; license and safety require review. No LLM calls."
+}
