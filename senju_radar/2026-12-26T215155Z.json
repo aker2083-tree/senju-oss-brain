@@ -1,0 +1,48 @@
+{
+  "time": "2026-12-26T21:51:55.425153+00:00",
+  "status": "ok",
+  "errors": [],
+  "candidates": [
+    {
+      "name": "LibreChat-AI/LibreChat",
+      "url": "https://github.com/LibreChat-AI/LibreChat",
+      "pushed": "2026-12-26T21:45:03Z",
+      "license": "MIT",
+      "stars": 48632,
+      "topic": "agent memory"
+    },
+    {
+      "name": "trycua/cua",
+      "url": "https://github.com/trycua/cua",
+      "pushed": "2026-12-26T21:48:46Z",
+      "license": "MIT",
+      "stars": 37156,
+      "topic": "agent sandbox"
+    },
+    {
+      "name": "omnigent-ai/omnigent",
+      "url": "https://github.com/omnigent-ai/omnigent",
+      "pushed": "2026-12-26T21:41:39Z",
+      "license": "Apache-2.0",
+      "stars": 11949,
+      "topic": "agent sandbox"
+    },
+    {
+      "name": "kyegomez/swarms",
+      "url": "https://github.com/kyegomez/swarms",
+      "pushed": "2026-12-26T20:22:13Z",
+      "license": "Apache-2.0",
+      "stars": 7488,
+      "topic": "multi agent orchestration"
+    },
+    {
+      "name": "perplexityai/SPACE",
+      "url": "https://github.com/perplexityai/SPACE",
+      "pushed": "2026-12-26T21:50:48Z",
+      "license": "Apache-2.0",
+      "stars": 2211,
+      "topic": "agent sandbox"
+    }
+  ],
+  "note": "Metadata only; license and safety require review. No LLM calls."
+}

@@ -1,46 +1,46 @@
 {
-  "time": "2026-12-26T13:07:46.127030+00:00",
+  "time": "2026-12-26T21:51:55.425153+00:00",
   "status": "ok",
   "errors": [],
   "candidates": [
     {
-      "name": "trycua/cua",
-      "url": "https://github.com/trycua/cua",
-      "pushed": "2026-12-26T13:06:33Z",
+      "name": "LibreChat-AI/LibreChat",
+      "url": "https://github.com/LibreChat-AI/LibreChat",
+      "pushed": "2026-12-26T21:45:03Z",
       "license": "MIT",
-      "stars": 37137,
-      "topic": "agent sandbox"
+      "stars": 48632,
+      "topic": "agent memory"
     },
     {
-      "name": "rohitg00/agentmemory",
-      "url": "https://github.com/rohitg00/agentmemory",
-      "pushed": "2026-12-26T13:03:46Z",
-      "license": "Apache-2.0",
-      "stars": 31128,
-      "topic": "agent memory"
+      "name": "trycua/cua",
+      "url": "https://github.com/trycua/cua",
+      "pushed": "2026-12-26T21:48:46Z",
+      "license": "MIT",
+      "stars": 37156,
+      "topic": "agent sandbox"
     },
     {
       "name": "omnigent-ai/omnigent",
       "url": "https://github.com/omnigent-ai/omnigent",
-      "pushed": "2026-12-26T13:06:04Z",
+      "pushed": "2026-12-26T21:41:39Z",
       "license": "Apache-2.0",
-      "stars": 11947,
+      "stars": 11949,
       "topic": "agent sandbox"
     },
     {
-      "name": "strukto-ai/mirage",
-      "url": "https://github.com/strukto-ai/mirage",
-      "pushed": "2026-12-26T13:07:17Z",
+      "name": "kyegomez/swarms",
+      "url": "https://github.com/kyegomez/swarms",
+      "pushed": "2026-12-26T20:22:13Z",
       "license": "Apache-2.0",
-      "stars": 4078,
-      "topic": "agent sandbox"
+      "stars": 7488,
+      "topic": "multi agent orchestration"
     },
     {
-      "name": "Ephemeral-AI-Lab/layerfs",
-      "url": "https://github.com/Ephemeral-AI-Lab/layerfs",
-      "pushed": "2026-12-26T12:51:30Z",
-      "license": "MIT",
-      "stars": 3466,
+      "name": "perplexityai/SPACE",
+      "url": "https://github.com/perplexityai/SPACE",
+      "pushed": "2026-12-26T21:50:48Z",
+      "license": "Apache-2.0",
+      "stars": 2211,
       "topic": "agent sandbox"
     }
   ],
