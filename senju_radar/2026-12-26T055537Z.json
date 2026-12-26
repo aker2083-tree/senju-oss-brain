@@ -1,0 +1,48 @@
+{
+  "time": "2026-12-26T05:55:37.414580+00:00",
+  "status": "ok",
+  "errors": [],
+  "candidates": [
+    {
+      "name": "trycua/cua",
+      "url": "https://github.com/trycua/cua",
+      "pushed": "2026-12-26T05:32:33Z",
+      "license": "MIT",
+      "stars": 37109,
+      "topic": "agent sandbox"
+    },
+    {
+      "name": "omnigent-ai/omnigent",
+      "url": "https://github.com/omnigent-ai/omnigent",
+      "pushed": "2026-12-26T05:14:42Z",
+      "license": "Apache-2.0",
+      "stars": 11944,
+      "topic": "agent sandbox"
+    },
+    {
+      "name": "smol-machines/smolvm",
+      "url": "https://github.com/smol-machines/smolvm",
+      "pushed": "2026-12-26T05:39:43Z",
+      "license": "Apache-2.0",
+      "stars": 7492,
+      "topic": "agent sandbox"
+    },
+    {
+      "name": "Ephemeral-AI-Lab/layerfs",
+      "url": "https://github.com/Ephemeral-AI-Lab/layerfs",
+      "pushed": "2026-12-26T05:43:02Z",
+      "license": "MIT",
+      "stars": 3452,
+      "topic": "agent sandbox"
+    },
+    {
+      "name": "boxlite-ai/boxlite",
+      "url": "https://github.com/boxlite-ai/boxlite",
+      "pushed": "2026-12-26T05:48:49Z",
+      "license": "Apache-2.0",
+      "stars": 2793,
+      "topic": "agent sandbox"
+    }
+  ],
+  "note": "Metadata only; license and safety require review. No LLM calls."
+}

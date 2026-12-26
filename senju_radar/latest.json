@@ -1,44 +1,44 @@
 {
-  "time": "2026-12-25T18:44:21.990250+00:00",
+  "time": "2026-12-26T05:55:37.414580+00:00",
   "status": "ok",
   "errors": [],
   "candidates": [
     {
       "name": "trycua/cua",
       "url": "https://github.com/trycua/cua",
-      "pushed": "2026-12-25T18:33:31Z",
+      "pushed": "2026-12-26T05:32:33Z",
       "license": "MIT",
-      "stars": 37087,
+      "stars": 37109,
       "topic": "agent sandbox"
     },
     {
-      "name": "vercel/eve",
-      "url": "https://github.com/vercel/eve",
-      "pushed": "2026-12-25T18:23:32Z",
+      "name": "omnigent-ai/omnigent",
+      "url": "https://github.com/omnigent-ai/omnigent",
+      "pushed": "2026-12-26T05:14:42Z",
       "license": "Apache-2.0",
-      "stars": 6322,
+      "stars": 11944,
       "topic": "agent sandbox"
     },
     {
-      "name": "IBM/mcp-context-forge",
-      "url": "https://github.com/IBM/mcp-context-forge",
-      "pushed": "2026-12-24T10:21:57Z",
+      "name": "smol-machines/smolvm",
+      "url": "https://github.com/smol-machines/smolvm",
+      "pushed": "2026-12-26T05:39:43Z",
       "license": "Apache-2.0",
-      "stars": 5075,
-      "topic": "agent tool discovery"
+      "stars": 7492,
+      "topic": "agent sandbox"
     },
     {
-      "name": "strukto-ai/mirage",
-      "url": "https://github.com/strukto-ai/mirage",
-      "pushed": "2026-12-25T18:44:29Z",
-      "license": "Apache-2.0",
-      "stars": 4077,
+      "name": "Ephemeral-AI-Lab/layerfs",
+      "url": "https://github.com/Ephemeral-AI-Lab/layerfs",
+      "pushed": "2026-12-26T05:43:02Z",
+      "license": "MIT",
+      "stars": 3452,
       "topic": "agent sandbox"
     },
     {
       "name": "boxlite-ai/boxlite",
       "url": "https://github.com/boxlite-ai/boxlite",
-      "pushed": "2026-12-25T18:26:02Z",
+      "pushed": "2026-12-26T05:48:49Z",
       "license": "Apache-2.0",
       "stars": 2793,
       "topic": "agent sandbox"
