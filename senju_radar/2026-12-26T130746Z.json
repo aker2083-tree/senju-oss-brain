@@ -1,0 +1,48 @@
+{
+  "time": "2026-12-26T13:07:46.127030+00:00",
+  "status": "ok",
+  "errors": [],
+  "candidates": [
+    {
+      "name": "trycua/cua",
+      "url": "https://github.com/trycua/cua",
+      "pushed": "2026-12-26T13:06:33Z",
+      "license": "MIT",
+      "stars": 37137,
+      "topic": "agent sandbox"
+    },
+    {
+      "name": "rohitg00/agentmemory",
+      "url": "https://github.com/rohitg00/agentmemory",
+      "pushed": "2026-12-26T13:03:46Z",
+      "license": "Apache-2.0",
+      "stars": 31128,
+      "topic": "agent memory"
+    },
+    {
+      "name": "omnigent-ai/omnigent",
+      "url": "https://github.com/omnigent-ai/omnigent",
+      "pushed": "2026-12-26T13:06:04Z",
+      "license": "Apache-2.0",
+      "stars": 11947,
+      "topic": "agent sandbox"
+    },
+    {
+      "name": "strukto-ai/mirage",
+      "url": "https://github.com/strukto-ai/mirage",
+      "pushed": "2026-12-26T13:07:17Z",
+      "license": "Apache-2.0",
+      "stars": 4078,
+      "topic": "agent sandbox"
+    },
+    {
+      "name": "Ephemeral-AI-Lab/layerfs",
+      "url": "https://github.com/Ephemeral-AI-Lab/layerfs",
+      "pushed": "2026-12-26T12:51:30Z",
+      "license": "MIT",
+      "stars": 3466,
+      "topic": "agent sandbox"
+    }
+  ],
+  "note": "Metadata only; license and safety require review. No LLM calls."
+}

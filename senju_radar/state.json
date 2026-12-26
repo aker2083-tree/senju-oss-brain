@@ -1,10 +1,11 @@
 {
-  "Ephemeral-AI-Lab/layerfs": "2026-12-26T05:43:02Z",
+  "Ephemeral-AI-Lab/layerfs": "2026-12-26T12:51:30Z",
   "IBM/mcp-context-forge": "2026-12-24T10:21:57Z",
   "boxlite-ai/boxlite": "2026-12-26T05:48:49Z",
-  "omnigent-ai/omnigent": "2026-12-26T05:14:42Z",
+  "omnigent-ai/omnigent": "2026-12-26T13:06:04Z",
+  "rohitg00/agentmemory": "2026-12-26T13:03:46Z",
   "smol-machines/smolvm": "2026-12-26T05:39:43Z",
-  "strukto-ai/mirage": "2026-12-25T18:44:29Z",
-  "trycua/cua": "2026-12-26T05:32:33Z",
+  "strukto-ai/mirage": "2026-12-26T13:07:17Z",
+  "trycua/cua": "2026-12-26T13:06:33Z",
   "vercel/eve": "2026-12-25T18:23:32Z"
 }

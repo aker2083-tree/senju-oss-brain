@@ -1,46 +1,46 @@
 {
-  "time": "2026-12-26T05:55:37.414580+00:00",
+  "time": "2026-12-26T13:07:46.127030+00:00",
   "status": "ok",
   "errors": [],
   "candidates": [
     {
       "name": "trycua/cua",
       "url": "https://github.com/trycua/cua",
-      "pushed": "2026-12-26T05:32:33Z",
+      "pushed": "2026-12-26T13:06:33Z",
       "license": "MIT",
-      "stars": 37109,
+      "stars": 37137,
       "topic": "agent sandbox"
+    },
+    {
+      "name": "rohitg00/agentmemory",
+      "url": "https://github.com/rohitg00/agentmemory",
+      "pushed": "2026-12-26T13:03:46Z",
+      "license": "Apache-2.0",
+      "stars": 31128,
+      "topic": "agent memory"
     },
     {
       "name": "omnigent-ai/omnigent",
       "url": "https://github.com/omnigent-ai/omnigent",
-      "pushed": "2026-12-26T05:14:42Z",
+      "pushed": "2026-12-26T13:06:04Z",
       "license": "Apache-2.0",
-      "stars": 11944,
+      "stars": 11947,
       "topic": "agent sandbox"
     },
     {
-      "name": "smol-machines/smolvm",
-      "url": "https://github.com/smol-machines/smolvm",
-      "pushed": "2026-12-26T05:39:43Z",
+      "name": "strukto-ai/mirage",
+      "url": "https://github.com/strukto-ai/mirage",
+      "pushed": "2026-12-26T13:07:17Z",
       "license": "Apache-2.0",
-      "stars": 7492,
+      "stars": 4078,
       "topic": "agent sandbox"
     },
     {
       "name": "Ephemeral-AI-Lab/layerfs",
       "url": "https://github.com/Ephemeral-AI-Lab/layerfs",
-      "pushed": "2026-12-26T05:43:02Z",
+      "pushed": "2026-12-26T12:51:30Z",
       "license": "MIT",
-      "stars": 3452,
-      "topic": "agent sandbox"
-    },
-    {
-      "name": "boxlite-ai/boxlite",
-      "url": "https://github.com/boxlite-ai/boxlite",
-      "pushed": "2026-12-26T05:48:49Z",
-      "license": "Apache-2.0",
-      "stars": 2793,
+      "stars": 3466,
       "topic": "agent sandbox"
     }
   ],
