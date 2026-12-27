@@ -1,0 +1,48 @@
+{
+  "time": "2026-12-27T13:21:26.166088+00:00",
+  "status": "ok",
+  "errors": [],
+  "candidates": [
+    {
+      "name": "bytedance/deer-flow",
+      "url": "https://github.com/bytedance/deer-flow",
+      "pushed": "2026-12-27T13:11:38Z",
+      "license": "MIT",
+      "stars": 86825,
+      "topic": "agent sandbox"
+    },
+    {
+      "name": "LibreChat-AI/LibreChat",
+      "url": "https://github.com/LibreChat-AI/LibreChat",
+      "pushed": "2026-12-27T13:00:29Z",
+      "license": "MIT",
+      "stars": 48647,
+      "topic": "agent memory"
+    },
+    {
+      "name": "trycua/cua",
+      "url": "https://github.com/trycua/cua",
+      "pushed": "2026-12-27T13:19:21Z",
+      "license": "MIT",
+      "stars": 37196,
+      "topic": "agent sandbox"
+    },
+    {
+      "name": "HolmesGPT/holmesgpt",
+      "url": "https://github.com/HolmesGPT/holmesgpt",
+      "pushed": "2026-12-27T12:34:31Z",
+      "license": "Apache-2.0",
+      "stars": 4240,
+      "topic": "agent sandbox"
+    },
+    {
+      "name": "strukto-ai/mirage",
+      "url": "https://github.com/strukto-ai/mirage",
+      "pushed": "2026-12-27T13:18:00Z",
+      "license": "Apache-2.0",
+      "stars": 4080,
+      "topic": "agent sandbox"
+    }
+  ],
+  "note": "Metadata only; license and safety require review. No LLM calls."
+}
