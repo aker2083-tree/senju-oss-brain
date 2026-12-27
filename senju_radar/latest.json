@@ -1,47 +1,47 @@
 {
-  "time": "2026-12-26T21:51:55.425153+00:00",
+  "time": "2026-12-27T05:48:24.114683+00:00",
   "status": "ok",
   "errors": [],
   "candidates": [
     {
       "name": "LibreChat-AI/LibreChat",
       "url": "https://github.com/LibreChat-AI/LibreChat",
-      "pushed": "2026-12-26T21:45:03Z",
+      "pushed": "2026-12-27T05:42:19Z",
       "license": "MIT",
-      "stars": 48632,
+      "stars": 48636,
       "topic": "agent memory"
     },
     {
       "name": "trycua/cua",
       "url": "https://github.com/trycua/cua",
-      "pushed": "2026-12-26T21:48:46Z",
+      "pushed": "2026-12-27T05:47:41Z",
       "license": "MIT",
-      "stars": 37156,
+      "stars": 37169,
       "topic": "agent sandbox"
     },
     {
-      "name": "omnigent-ai/omnigent",
-      "url": "https://github.com/omnigent-ai/omnigent",
-      "pushed": "2026-12-26T21:41:39Z",
+      "name": "gastownhall/beads",
+      "url": "https://github.com/gastownhall/beads",
+      "pushed": "2026-12-27T05:46:31Z",
+      "license": "MIT",
+      "stars": 29884,
+      "topic": "agent memory"
+    },
+    {
+      "name": "opensandbox-group/OpenSandbox",
+      "url": "https://github.com/opensandbox-group/OpenSandbox",
+      "pushed": "2026-12-27T04:57:28Z",
       "license": "Apache-2.0",
-      "stars": 11949,
+      "stars": 18640,
       "topic": "agent sandbox"
     },
     {
       "name": "kyegomez/swarms",
       "url": "https://github.com/kyegomez/swarms",
-      "pushed": "2026-12-26T20:22:13Z",
+      "pushed": "2026-12-27T05:26:49Z",
       "license": "Apache-2.0",
-      "stars": 7488,
+      "stars": 7489,
       "topic": "multi agent orchestration"
-    },
-    {
-      "name": "perplexityai/SPACE",
-      "url": "https://github.com/perplexityai/SPACE",
-      "pushed": "2026-12-26T21:50:48Z",
-      "license": "Apache-2.0",
-      "stars": 2211,
-      "topic": "agent sandbox"
     }
   ],
   "note": "Metadata only; license and safety require review. No LLM calls."
