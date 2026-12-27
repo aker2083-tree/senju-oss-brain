@@ -1,47 +1,47 @@
 {
-  "time": "2026-12-27T13:21:26.166088+00:00",
+  "time": "2026-12-27T22:18:39.967927+00:00",
   "status": "ok",
   "errors": [],
   "candidates": [
     {
-      "name": "bytedance/deer-flow",
-      "url": "https://github.com/bytedance/deer-flow",
-      "pushed": "2026-12-27T13:11:38Z",
+      "name": "trycua/cua",
+      "url": "https://github.com/trycua/cua",
+      "pushed": "2026-12-27T22:17:32Z",
       "license": "MIT",
-      "stars": 86825,
+      "stars": 37226,
       "topic": "agent sandbox"
     },
     {
-      "name": "LibreChat-AI/LibreChat",
-      "url": "https://github.com/LibreChat-AI/LibreChat",
-      "pushed": "2026-12-27T13:00:29Z",
-      "license": "MIT",
-      "stars": 48647,
+      "name": "rohitg00/agentmemory",
+      "url": "https://github.com/rohitg00/agentmemory",
+      "pushed": "2026-12-27T21:52:32Z",
+      "license": "Apache-2.0",
+      "stars": 31147,
       "topic": "agent memory"
     },
     {
-      "name": "trycua/cua",
-      "url": "https://github.com/trycua/cua",
-      "pushed": "2026-12-27T13:19:21Z",
+      "name": "omnigent-ai/omnigent",
+      "url": "https://github.com/omnigent-ai/omnigent",
+      "pushed": "2026-12-27T22:02:46Z",
+      "license": "Apache-2.0",
+      "stars": 11955,
+      "topic": "agent sandbox"
+    },
+    {
+      "name": "mattpocock/sandcastle",
+      "url": "https://github.com/mattpocock/sandcastle",
+      "pushed": "2026-12-27T22:10:17Z",
       "license": "MIT",
-      "stars": 37196,
+      "stars": 9665,
       "topic": "agent sandbox"
     },
     {
-      "name": "HolmesGPT/holmesgpt",
-      "url": "https://github.com/HolmesGPT/holmesgpt",
-      "pushed": "2026-12-27T12:34:31Z",
+      "name": "kyegomez/swarms",
+      "url": "https://github.com/kyegomez/swarms",
+      "pushed": "2026-12-27T21:13:16Z",
       "license": "Apache-2.0",
-      "stars": 4240,
-      "topic": "agent sandbox"
-    },
-    {
-      "name": "strukto-ai/mirage",
-      "url": "https://github.com/strukto-ai/mirage",
-      "pushed": "2026-12-27T13:18:00Z",
-      "license": "Apache-2.0",
-      "stars": 4080,
-      "topic": "agent sandbox"
+      "stars": 7491,
+      "topic": "multi agent orchestration"
     }
   ],
   "note": "Metadata only; license and safety require review. No LLM calls."

@@ -1,0 +1,48 @@
+{
+  "time": "2026-12-27T22:18:39.967927+00:00",
+  "status": "ok",
+  "errors": [],
+  "candidates": [
+    {
+      "name": "trycua/cua",
+      "url": "https://github.com/trycua/cua",
+      "pushed": "2026-12-27T22:17:32Z",
+      "license": "MIT",
+      "stars": 37226,
+      "topic": "agent sandbox"
+    },
+    {
+      "name": "rohitg00/agentmemory",
+      "url": "https://github.com/rohitg00/agentmemory",
+      "pushed": "2026-12-27T21:52:32Z",
+      "license": "Apache-2.0",
+      "stars": 31147,
+      "topic": "agent memory"
+    },
+    {
+      "name": "omnigent-ai/omnigent",
+      "url": "https://github.com/omnigent-ai/omnigent",
+      "pushed": "2026-12-27T22:02:46Z",
+      "license": "Apache-2.0",
+      "stars": 11955,
+      "topic": "agent sandbox"
+    },
+    {
+      "name": "mattpocock/sandcastle",
+      "url": "https://github.com/mattpocock/sandcastle",
+      "pushed": "2026-12-27T22:10:17Z",
+      "license": "MIT",
+      "stars": 9665,
+      "topic": "agent sandbox"
+    },
+    {
+      "name": "kyegomez/swarms",
+      "url": "https://github.com/kyegomez/swarms",
+      "pushed": "2026-12-27T21:13:16Z",
+      "license": "Apache-2.0",
+      "stars": 7491,
+      "topic": "multi agent orchestration"
+    }
+  ],
+  "note": "Metadata only; license and safety require review. No LLM calls."
+}
