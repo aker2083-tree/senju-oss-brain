@@ -1,0 +1,48 @@
+{
+  "time": "2026-12-28T22:30:19.011577+00:00",
+  "status": "ok",
+  "errors": [],
+  "candidates": [
+    {
+      "name": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "pushed": "2026-12-28T22:19:43Z",
+      "license": "MIT",
+      "stars": 331008,
+      "topic": "agent memory"
+    },
+    {
+      "name": "trycua/cua",
+      "url": "https://github.com/trycua/cua",
+      "pushed": "2026-12-28T22:29:55Z",
+      "license": "MIT",
+      "stars": 37298,
+      "topic": "agent sandbox"
+    },
+    {
+      "name": "osaurus-ai/osaurus",
+      "url": "https://github.com/osaurus-ai/osaurus",
+      "pushed": "2026-12-28T22:00:43Z",
+      "license": "MIT",
+      "stars": 8355,
+      "topic": "agent memory"
+    },
+    {
+      "name": "kyegomez/swarms",
+      "url": "https://github.com/kyegomez/swarms",
+      "pushed": "2026-12-28T22:07:56Z",
+      "license": "Apache-2.0",
+      "stars": 7495,
+      "topic": "multi agent orchestration"
+    },
+    {
+      "name": "vercel/eve",
+      "url": "https://github.com/vercel/eve",
+      "pushed": "2026-12-28T22:22:54Z",
+      "license": "Apache-2.0",
+      "stars": 6334,
+      "topic": "agent sandbox"
+    }
+  ],
+  "note": "Metadata only; license and safety require review. No LLM calls."
+}
