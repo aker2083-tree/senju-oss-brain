@@ -1,7 +1,7 @@
 {
-  "Ephemeral-AI-Lab/layerfs": "2026-12-26T12:51:30Z",
-  "HolmesGPT/holmesgpt": "2026-12-27T12:34:31Z",
-  "IBM/mcp-context-forge": "2026-12-24T10:21:57Z",
+  "Ephemeral-AI-Lab/layerfs": "2026-12-29T19:38:31Z",
+  "HolmesGPT/holmesgpt": "2026-12-29T19:57:22Z",
+  "IBM/mcp-context-forge": "2026-12-29T14:53:25Z",
   "LibreChat-AI/LibreChat": "2026-12-28T06:32:26Z",
   "affaan-m/ECC": "2026-12-28T22:19:43Z",
   "boxlite-ai/boxlite": "2026-12-26T05:48:49Z",
@@ -13,11 +13,12 @@
   "opensandbox-group/OpenSandbox": "2026-12-29T06:15:11Z",
   "osaurus-ai/osaurus": "2026-12-28T22:00:43Z",
   "perplexityai/SPACE": "2026-12-26T21:50:48Z",
+  "plastic-labs/honcho": "2026-12-29T19:40:12Z",
   "rohitg00/agentmemory": "2026-12-27T21:52:32Z",
   "simular-ai/Agent-S": "2026-12-29T07:04:52Z",
   "smol-machines/smolvm": "2026-12-26T05:39:43Z",
   "strukto-ai/mirage": "2026-12-27T13:18:00Z",
-  "trycua/cua": "2026-12-29T07:08:56Z",
+  "trycua/cua": "2026-12-29T19:58:19Z",
   "vercel/eve": "2026-12-28T22:22:54Z",
   "volcengine/OpenViking": "2026-12-29T07:09:47Z"
 }

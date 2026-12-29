@@ -1,0 +1,48 @@
+{
+  "time": "2026-12-29T19:59:37.279977+00:00",
+  "status": "ok",
+  "errors": [],
+  "candidates": [
+    {
+      "name": "trycua/cua",
+      "url": "https://github.com/trycua/cua",
+      "pushed": "2026-12-29T19:58:19Z",
+      "license": "MIT",
+      "stars": 37383,
+      "topic": "agent sandbox"
+    },
+    {
+      "name": "plastic-labs/honcho",
+      "url": "https://github.com/plastic-labs/honcho",
+      "pushed": "2026-12-29T19:40:12Z",
+      "license": "AGPL-3.0",
+      "stars": 8636,
+      "topic": "agent memory"
+    },
+    {
+      "name": "IBM/mcp-context-forge",
+      "url": "https://github.com/IBM/mcp-context-forge",
+      "pushed": "2026-12-29T14:53:25Z",
+      "license": "Apache-2.0",
+      "stars": 5094,
+      "topic": "agent tool discovery"
+    },
+    {
+      "name": "HolmesGPT/holmesgpt",
+      "url": "https://github.com/HolmesGPT/holmesgpt",
+      "pushed": "2026-12-29T19:57:22Z",
+      "license": "Apache-2.0",
+      "stars": 4282,
+      "topic": "agent sandbox"
+    },
+    {
+      "name": "Ephemeral-AI-Lab/layerfs",
+      "url": "https://github.com/Ephemeral-AI-Lab/layerfs",
+      "pushed": "2026-12-29T19:38:31Z",
+      "license": "MIT",
+      "stars": 3571,
+      "topic": "agent sandbox"
+    }
+  ],
+  "note": "Metadata only; license and safety require review. No LLM calls."
+}
