@@ -1,0 +1,48 @@
+{
+  "time": "2026-12-29T07:11:11.883486+00:00",
+  "status": "ok",
+  "errors": [],
+  "candidates": [
+    {
+      "name": "bytedance/deer-flow",
+      "url": "https://github.com/bytedance/deer-flow",
+      "pushed": "2026-12-29T06:20:56Z",
+      "license": "MIT",
+      "stars": 87269,
+      "topic": "agent sandbox"
+    },
+    {
+      "name": "volcengine/OpenViking",
+      "url": "https://github.com/volcengine/OpenViking",
+      "pushed": "2026-12-29T07:09:47Z",
+      "license": "AGPL-3.0",
+      "stars": 44224,
+      "topic": "agent memory"
+    },
+    {
+      "name": "trycua/cua",
+      "url": "https://github.com/trycua/cua",
+      "pushed": "2026-12-29T07:08:56Z",
+      "license": "MIT",
+      "stars": 37333,
+      "topic": "agent sandbox"
+    },
+    {
+      "name": "opensandbox-group/OpenSandbox",
+      "url": "https://github.com/opensandbox-group/OpenSandbox",
+      "pushed": "2026-12-29T06:15:11Z",
+      "license": "Apache-2.0",
+      "stars": 18683,
+      "topic": "agent sandbox"
+    },
+    {
+      "name": "simular-ai/Agent-S",
+      "url": "https://github.com/simular-ai/Agent-S",
+      "pushed": "2026-12-29T07:04:52Z",
+      "license": "Apache-2.0",
+      "stars": 13368,
+      "topic": "agent memory"
+    }
+  ],
+  "note": "Metadata only; license and safety require review. No LLM calls."
+}
