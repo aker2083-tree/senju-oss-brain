@@ -1,46 +1,46 @@
 {
-  "time": "2026-12-30T06:33:37.004222+00:00",
+  "time": "2026-12-30T23:47:00.818818+00:00",
   "status": "ok",
   "errors": [],
   "candidates": [
     {
       "name": "bytedance/deer-flow",
       "url": "https://github.com/bytedance/deer-flow",
-      "pushed": "2026-12-30T06:22:15Z",
+      "pushed": "2026-12-30T22:56:44Z",
       "license": "MIT",
-      "stars": 87570,
+      "stars": 87815,
       "topic": "agent sandbox"
-    },
-    {
-      "name": "ruvnet/ruflo",
-      "url": "https://github.com/ruvnet/ruflo",
-      "pushed": "2026-12-30T06:29:30Z",
-      "license": "MIT",
-      "stars": 85649,
-      "topic": "agent memory"
-    },
-    {
-      "name": "volcengine/OpenViking",
-      "url": "https://github.com/volcengine/OpenViking",
-      "pushed": "2026-12-30T06:30:53Z",
-      "license": "AGPL-3.0",
-      "stars": 44281,
-      "topic": "agent memory"
-    },
-    {
-      "name": "pingcap/tidb",
-      "url": "https://github.com/pingcap/tidb",
-      "pushed": "2026-12-30T06:16:40Z",
-      "license": "Apache-2.0",
-      "stars": 40902,
-      "topic": "agent memory"
     },
     {
       "name": "trycua/cua",
       "url": "https://github.com/trycua/cua",
-      "pushed": "2026-12-30T06:30:40Z",
+      "pushed": "2026-12-30T23:46:14Z",
       "license": "MIT",
-      "stars": 37406,
+      "stars": 37458,
+      "topic": "agent sandbox"
+    },
+    {
+      "name": "simular-ai/Agent-S",
+      "url": "https://github.com/simular-ai/Agent-S",
+      "pushed": "2026-12-30T23:15:00Z",
+      "license": "Apache-2.0",
+      "stars": 13385,
+      "topic": "agent memory"
+    },
+    {
+      "name": "trailhq/Trail-Code",
+      "url": "https://github.com/trailhq/Trail-Code",
+      "pushed": "2026-12-30T23:39:52Z",
+      "license": "MIT",
+      "stars": 11908,
+      "topic": "agent memory"
+    },
+    {
+      "name": "vercel/eve",
+      "url": "https://github.com/vercel/eve",
+      "pushed": "2026-12-30T23:40:14Z",
+      "license": "Apache-2.0",
+      "stars": 6354,
       "topic": "agent sandbox"
     }
   ],

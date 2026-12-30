@@ -1,0 +1,48 @@
+{
+  "time": "2026-12-30T23:47:00.818818+00:00",
+  "status": "ok",
+  "errors": [],
+  "candidates": [
+    {
+      "name": "bytedance/deer-flow",
+      "url": "https://github.com/bytedance/deer-flow",
+      "pushed": "2026-12-30T22:56:44Z",
+      "license": "MIT",
+      "stars": 87815,
+      "topic": "agent sandbox"
+    },
+    {
+      "name": "trycua/cua",
+      "url": "https://github.com/trycua/cua",
+      "pushed": "2026-12-30T23:46:14Z",
+      "license": "MIT",
+      "stars": 37458,
+      "topic": "agent sandbox"
+    },
+    {
+      "name": "simular-ai/Agent-S",
+      "url": "https://github.com/simular-ai/Agent-S",
+      "pushed": "2026-12-30T23:15:00Z",
+      "license": "Apache-2.0",
+      "stars": 13385,
+      "topic": "agent memory"
+    },
+    {
+      "name": "trailhq/Trail-Code",
+      "url": "https://github.com/trailhq/Trail-Code",
+      "pushed": "2026-12-30T23:39:52Z",
+      "license": "MIT",
+      "stars": 11908,
+      "topic": "agent memory"
+    },
+    {
+      "name": "vercel/eve",
+      "url": "https://github.com/vercel/eve",
+      "pushed": "2026-12-30T23:40:14Z",
+      "license": "Apache-2.0",
+      "stars": 6354,
+      "topic": "agent sandbox"
+    }
+  ],
+  "note": "Metadata only; license and safety require review. No LLM calls."
+}
