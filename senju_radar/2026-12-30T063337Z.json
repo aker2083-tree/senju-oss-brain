@@ -1,0 +1,48 @@
+{
+  "time": "2026-12-30T06:33:37.004222+00:00",
+  "status": "ok",
+  "errors": [],
+  "candidates": [
+    {
+      "name": "bytedance/deer-flow",
+      "url": "https://github.com/bytedance/deer-flow",
+      "pushed": "2026-12-30T06:22:15Z",
+      "license": "MIT",
+      "stars": 87570,
+      "topic": "agent sandbox"
+    },
+    {
+      "name": "ruvnet/ruflo",
+      "url": "https://github.com/ruvnet/ruflo",
+      "pushed": "2026-12-30T06:29:30Z",
+      "license": "MIT",
+      "stars": 85649,
+      "topic": "agent memory"
+    },
+    {
+      "name": "volcengine/OpenViking",
+      "url": "https://github.com/volcengine/OpenViking",
+      "pushed": "2026-12-30T06:30:53Z",
+      "license": "AGPL-3.0",
+      "stars": 44281,
+      "topic": "agent memory"
+    },
+    {
+      "name": "pingcap/tidb",
+      "url": "https://github.com/pingcap/tidb",
+      "pushed": "2026-12-30T06:16:40Z",
+      "license": "Apache-2.0",
+      "stars": 40902,
+      "topic": "agent memory"
+    },
+    {
+      "name": "trycua/cua",
+      "url": "https://github.com/trycua/cua",
+      "pushed": "2026-12-30T06:30:40Z",
+      "license": "MIT",
+      "stars": 37406,
+      "topic": "agent sandbox"
+    }
+  ],
+  "note": "Metadata only; license and safety require review. No LLM calls."
+}
