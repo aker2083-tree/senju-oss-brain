@@ -1,8 +1,9 @@
 {
+  "DeusData/codebase-memory-mcp": "2026-12-31T19:38:29Z",
   "Ephemeral-AI-Lab/layerfs": "2026-12-29T19:38:31Z",
   "HolmesGPT/holmesgpt": "2026-12-29T19:57:22Z",
   "IBM/mcp-context-forge": "2026-12-29T14:53:25Z",
-  "LibreChat-AI/LibreChat": "2026-12-28T06:32:26Z",
+  "LibreChat-AI/LibreChat": "2026-12-31T19:47:34Z",
   "affaan-m/ECC": "2026-12-28T22:19:43Z",
   "boxlite-ai/boxlite": "2026-12-26T05:48:49Z",
   "bytedance/deer-flow": "2026-12-31T05:51:57Z",
@@ -16,12 +17,12 @@
   "pingcap/tidb": "2026-12-30T06:16:40Z",
   "plastic-labs/honcho": "2026-12-29T19:40:12Z",
   "rohitg00/agentmemory": "2026-12-27T21:52:32Z",
-  "ruvnet/ruflo": "2026-12-30T06:29:30Z",
+  "ruvnet/ruflo": "2026-12-31T19:52:10Z",
   "simular-ai/Agent-S": "2026-12-31T06:09:19Z",
   "smol-machines/smolvm": "2026-12-26T05:39:43Z",
   "strukto-ai/mirage": "2026-12-27T13:18:00Z",
-  "trailhq/Trail-Code": "2026-12-30T23:39:52Z",
-  "trycua/cua": "2026-12-31T06:19:21Z",
+  "trailhq/Trail-Code": "2026-12-31T19:52:27Z",
+  "trycua/cua": "2026-12-31T19:50:26Z",
   "vercel/eve": "2026-12-30T23:40:14Z",
   "volcengine/OpenViking": "2026-12-31T06:19:02Z"
 }

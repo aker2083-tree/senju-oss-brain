@@ -1,0 +1,48 @@
+{
+  "time": "2026-12-31T19:52:43.755504+00:00",
+  "status": "ok",
+  "errors": [],
+  "candidates": [
+    {
+      "name": "ruvnet/ruflo",
+      "url": "https://github.com/ruvnet/ruflo",
+      "pushed": "2026-12-31T19:52:10Z",
+      "license": "MIT",
+      "stars": 85841,
+      "topic": "agent memory"
+    },
+    {
+      "name": "DeusData/codebase-memory-mcp",
+      "url": "https://github.com/DeusData/codebase-memory-mcp",
+      "pushed": "2026-12-31T19:38:29Z",
+      "license": "MIT",
+      "stars": 50525,
+      "topic": "agent memory"
+    },
+    {
+      "name": "LibreChat-AI/LibreChat",
+      "url": "https://github.com/LibreChat-AI/LibreChat",
+      "pushed": "2026-12-31T19:47:34Z",
+      "license": "MIT",
+      "stars": 48803,
+      "topic": "agent memory"
+    },
+    {
+      "name": "trycua/cua",
+      "url": "https://github.com/trycua/cua",
+      "pushed": "2026-12-31T19:50:26Z",
+      "license": "MIT",
+      "stars": 37551,
+      "topic": "agent sandbox"
+    },
+    {
+      "name": "trailhq/Trail-Code",
+      "url": "https://github.com/trailhq/Trail-Code",
+      "pushed": "2026-12-31T19:52:27Z",
+      "license": "MIT",
+      "stars": 11922,
+      "topic": "agent memory"
+    }
+  ],
+  "note": "Metadata only; license and safety require review. No LLM calls."
+}

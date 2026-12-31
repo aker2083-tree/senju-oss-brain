@@ -1,47 +1,47 @@
 {
-  "time": "2026-12-31T06:25:50.496588+00:00",
+  "time": "2026-12-31T19:52:43.755504+00:00",
   "status": "ok",
   "errors": [],
   "candidates": [
     {
-      "name": "bytedance/deer-flow",
-      "url": "https://github.com/bytedance/deer-flow",
-      "pushed": "2026-12-31T05:51:57Z",
+      "name": "ruvnet/ruflo",
+      "url": "https://github.com/ruvnet/ruflo",
+      "pushed": "2026-12-31T19:52:10Z",
       "license": "MIT",
-      "stars": 87919,
-      "topic": "agent sandbox"
+      "stars": 85841,
+      "topic": "agent memory"
     },
     {
-      "name": "volcengine/OpenViking",
-      "url": "https://github.com/volcengine/OpenViking",
-      "pushed": "2026-12-31T06:19:02Z",
-      "license": "AGPL-3.0",
-      "stars": 44321,
+      "name": "DeusData/codebase-memory-mcp",
+      "url": "https://github.com/DeusData/codebase-memory-mcp",
+      "pushed": "2026-12-31T19:38:29Z",
+      "license": "MIT",
+      "stars": 50525,
+      "topic": "agent memory"
+    },
+    {
+      "name": "LibreChat-AI/LibreChat",
+      "url": "https://github.com/LibreChat-AI/LibreChat",
+      "pushed": "2026-12-31T19:47:34Z",
+      "license": "MIT",
+      "stars": 48803,
       "topic": "agent memory"
     },
     {
       "name": "trycua/cua",
       "url": "https://github.com/trycua/cua",
-      "pushed": "2026-12-31T06:19:21Z",
+      "pushed": "2026-12-31T19:50:26Z",
       "license": "MIT",
-      "stars": 37475,
+      "stars": 37551,
       "topic": "agent sandbox"
     },
     {
-      "name": "simular-ai/Agent-S",
-      "url": "https://github.com/simular-ai/Agent-S",
-      "pushed": "2026-12-31T06:09:19Z",
-      "license": "Apache-2.0",
-      "stars": 13388,
+      "name": "trailhq/Trail-Code",
+      "url": "https://github.com/trailhq/Trail-Code",
+      "pushed": "2026-12-31T19:52:27Z",
+      "license": "MIT",
+      "stars": 11922,
       "topic": "agent memory"
-    },
-    {
-      "name": "omnigent-ai/omnigent",
-      "url": "https://github.com/omnigent-ai/omnigent",
-      "pushed": "2026-12-31T06:24:18Z",
-      "license": "Apache-2.0",
-      "stars": 11993,
-      "topic": "agent sandbox"
     }
   ],
   "note": "Metadata only; license and safety require review. No LLM calls."
