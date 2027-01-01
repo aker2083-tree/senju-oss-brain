@@ -1,46 +1,46 @@
 {
-  "time": "2027-01-01T06:57:39.358579+00:00",
+  "time": "2027-01-01T19:54:39.598728+00:00",
   "status": "ok",
   "errors": [],
   "candidates": [
     {
-      "name": "affaan-m/ECC",
-      "url": "https://github.com/affaan-m/ECC",
-      "pushed": "2027-01-01T06:43:09Z",
-      "license": "MIT",
-      "stars": 332805,
-      "topic": "agent memory"
-    },
-    {
-      "name": "bytedance/deer-flow",
-      "url": "https://github.com/bytedance/deer-flow",
-      "pushed": "2027-01-01T06:26:39Z",
-      "license": "MIT",
-      "stars": 88416,
-      "topic": "agent sandbox"
-    },
-    {
       "name": "ruvnet/ruflo",
       "url": "https://github.com/ruvnet/ruflo",
-      "pushed": "2027-01-01T06:41:42Z",
+      "pushed": "2027-01-01T19:27:19Z",
       "license": "MIT",
-      "stars": 85877,
+      "stars": 85936,
       "topic": "agent memory"
     },
     {
       "name": "DeusData/codebase-memory-mcp",
       "url": "https://github.com/DeusData/codebase-memory-mcp",
-      "pushed": "2027-01-01T06:27:27Z",
+      "pushed": "2027-01-01T19:30:34Z",
       "license": "MIT",
-      "stars": 50530,
+      "stars": 50538,
       "topic": "agent memory"
     },
     {
-      "name": "volcengine/OpenViking",
-      "url": "https://github.com/volcengine/OpenViking",
-      "pushed": "2027-01-01T06:30:45Z",
-      "license": "AGPL-3.0",
-      "stars": 44347,
+      "name": "LibreChat-AI/LibreChat",
+      "url": "https://github.com/LibreChat-AI/LibreChat",
+      "pushed": "2027-01-01T19:51:54Z",
+      "license": "MIT",
+      "stars": 48818,
+      "topic": "agent memory"
+    },
+    {
+      "name": "trycua/cua",
+      "url": "https://github.com/trycua/cua",
+      "pushed": "2027-01-01T19:41:46Z",
+      "license": "MIT",
+      "stars": 37650,
+      "topic": "agent sandbox"
+    },
+    {
+      "name": "rohitg00/agentmemory",
+      "url": "https://github.com/rohitg00/agentmemory",
+      "pushed": "2027-01-01T19:45:35Z",
+      "license": "Apache-2.0",
+      "stars": 31235,
       "topic": "agent memory"
     }
   ],
