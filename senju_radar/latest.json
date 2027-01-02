@@ -1,46 +1,46 @@
 {
-  "time": "2027-01-01T19:54:39.598728+00:00",
+  "time": "2027-01-02T06:22:25.127810+00:00",
   "status": "ok",
   "errors": [],
   "candidates": [
     {
       "name": "ruvnet/ruflo",
       "url": "https://github.com/ruvnet/ruflo",
-      "pushed": "2027-01-01T19:27:19Z",
+      "pushed": "2027-01-02T06:12:54Z",
       "license": "MIT",
-      "stars": 85936,
-      "topic": "agent memory"
-    },
-    {
-      "name": "DeusData/codebase-memory-mcp",
-      "url": "https://github.com/DeusData/codebase-memory-mcp",
-      "pushed": "2027-01-01T19:30:34Z",
-      "license": "MIT",
-      "stars": 50538,
+      "stars": 85966,
       "topic": "agent memory"
     },
     {
       "name": "LibreChat-AI/LibreChat",
       "url": "https://github.com/LibreChat-AI/LibreChat",
-      "pushed": "2027-01-01T19:51:54Z",
+      "pushed": "2027-01-02T06:15:38Z",
       "license": "MIT",
-      "stars": 48818,
+      "stars": 48830,
       "topic": "agent memory"
     },
     {
       "name": "trycua/cua",
       "url": "https://github.com/trycua/cua",
-      "pushed": "2027-01-01T19:41:46Z",
+      "pushed": "2027-01-02T06:10:49Z",
       "license": "MIT",
-      "stars": 37650,
+      "stars": 37673,
       "topic": "agent sandbox"
     },
     {
-      "name": "rohitg00/agentmemory",
-      "url": "https://github.com/rohitg00/agentmemory",
-      "pushed": "2027-01-01T19:45:35Z",
+      "name": "omnigent-ai/omnigent",
+      "url": "https://github.com/omnigent-ai/omnigent",
+      "pushed": "2027-01-02T06:14:54Z",
       "license": "Apache-2.0",
-      "stars": 31235,
+      "stars": 12015,
+      "topic": "agent sandbox"
+    },
+    {
+      "name": "rlaope/oh-my-hermes",
+      "url": "https://github.com/rlaope/oh-my-hermes",
+      "pushed": "2027-01-02T06:20:44Z",
+      "license": "MIT",
+      "stars": 7006,
       "topic": "agent memory"
     }
   ],
